@@ -1,0 +1,19 @@
+.tab-item-container {
+  list-style-type: none;
+  margin: 0 10px;
+}
+
+.tab-btn {
+  background-color: transparent;
+  border: none;
+  color: #7b8794;
+  font-size: 18px;
+  font-family: 'Bree Serif';
+  cursor: pointer;
+  padding: 10px;
+}
+
+.active-tab-btn {
+  color: #2563eb;
+  border-bottom: 3px solid #2563eb;
+}

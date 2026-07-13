@@ -1,0 +1,32 @@
+.container {
+  background: linear-gradient(to bottom, #fff1eb, #ace0f9);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.app-list-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  padding-left: 0;
+}
+.tabs-container {
+  display: flex;
+  list-style-type: none;
+  padding-left: 0;
+}
+.search-container {
+  display: flex;
+  align-items: center;
+  border: 1px solid #7b8794;
+  border-radius: 5px;
+}
+.heading {
+  color: black;
+}
+
+.image {
+  width: 20px;
+  height: 20px;
+}
